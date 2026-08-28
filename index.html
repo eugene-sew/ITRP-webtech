@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>D.Nova — Product Designer & Design Wizard</title>
+  <meta name="description" content="Portfolio of D.Nova, a seasoned Product Designer who has completed 200+ projects and helped raise 50+ startups.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400&family=Syne:wght@500;600;700;800&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Main Canvas Wrapper -->
+  <div class="site-wrapper" id="app">
+    
+    <!-- Top Navigation Bar -->
+    <header class="navbar" id="navbar">
+      <div class="nav-left">
+        <!-- Fox/Wolf Geometric Logo -->
+        <a href="#home" class="logo-link" id="logoLink" aria-label="Home">
+          <svg class="wolf-logo" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M20 4L13 14L4 12L7 21L3 27L12 25L20 36L28 25L37 27L33 21L36 12L27 14L20 4Z" fill="#111111" />
+            <path d="M20 12L15 19L20 25L25 19L20 12Z" fill="#F5F5F7" />
+            <path d="M20 28L16 23L20 21L24 23L20 28Z" fill="#111111" />
+          </svg>
+        </a>
+
+        <!-- Nav Links -->
+        <nav class="nav-menu" id="navMenu">
+          <a href="#about" class="nav-item active" id="navAbout">About Me</a>
+          <a href="#portfolio" class="nav-item" id="navPortfolio">Portfolio</a>
+          <a href="#services" class="nav-item" id="navServices">Services</a>
+          <a href="#blog" class="nav-item" id="navBlog">Blog</a>
+        </nav>
+      </div>
+
+      <div class="nav-right">
+        <a href="#book" class="book-call-btn" id="bookCallBtn">
+          <span>Book A Call</span>
+          <svg class="arrow-up-right" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </div>
+    </header>
+
+    <!-- Hero Section Container -->
+    <main class="hero-container" id="heroContainer">
+
+      <!-- Left Vertical Rail -->
+      <aside class="left-rail" aria-hidden="true">
+        <div class="rail-top-text">Product designer</div>
+        <div class="rail-line"></div>
+        <div class="rail-bottom-text">2024</div>
+      </aside>
+
+      <!-- Central Hero Content Grid -->
+      <div class="hero-content-area">
+
+        <!-- Left Side: Stats, Main Headline & Subtitle -->
+        <div class="hero-text-block">
+          
+          <!-- Metrics / Stats Row -->
+          <div class="stats-row">
+            <div class="stat-card" id="statCompleted">
+              <div class="stat-value">
+                <span class="plus">+</span><span class="counter" data-target="200">0</span>
+              </div>
+              <div class="stat-label">Project completed</div>
+            </div>
+
+            <div class="stat-card" id="statRaised">
+              <div class="stat-value">
+                <span class="plus">+</span><span class="counter" data-target="50">0</span>
+              </div>
+              <div class="stat-label">Startup raised</div>
+            </div>
+          </div>
+
+          <!-- Main Hero Greeting & Title -->
+          <div class="title-group">
+            <h1 class="main-title" id="mainTitle">Hello</h1>
+            <p class="subtitle" id="subtitle">
+              <span class="dash">—</span> It's D.Nova a design wizerd
+            </p>
+          </div>
+
+          <!-- Bottom Action / Scroll Down -->
+          <div class="scroll-down-wrapper">
+            <a href="#portfolio" class="scroll-down-btn" id="scrollDownBtn">
+              <span>Scroll down</span>
+              <svg class="arrow-down" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M8 3.5V12.5M8 12.5L3.5 8M8 12.5L12.5 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+
+        </div>
+
+        <!-- Right Side: Person Hero Portrait -->
+        <div class="hero-visual-wrapper" id="visualWrapper">
+          <div class="portrait-container" id="portraitContainer">
+            <img 
+              src="person.png" 
+              alt="Portrait of D.Nova" 
+              class="hero-portrait" 
+              id="heroPortrait"
+              draggable="false"
+            />
+          </div>
+        </div>
+
+      </div>
+
+    </main>
+
+    <!-- Modal for 'Book A Call' interaction -->
+    <div class="booking-modal-backdrop" id="bookingModal">
+      <div class="booking-modal-card">
+        <button class="close-modal-btn" id="closeModalBtn" aria-label="Close modal">&times;</button>
+        <div class="modal-badge">Direct Consultation</div>
+        <h2 class="modal-title">Schedule a Strategy Call</h2>
+        <p class="modal-description">Select a time with D.Nova to discuss your brand, product design architecture, or startup funding deck.</p>
+        
+        <form class="modal-form" id="bookingForm" onsubmit="return false;">
+          <div class="form-group">
+            <label for="clientName">Your Name</label>
+            <input type="text" id="clientName" placeholder="e.g. Sarah Jenkins" required>
+          </div>
+          <div class="form-group">
+            <label for="clientEmail">Email Address</label>
+            <input type="email" id="clientEmail" placeholder="sarah@company.com" required>
+          </div>
+          <div class="form-group">
+            <label for="projectType">Project Scope</label>
+            <select id="projectType">
+              <option value="product">Full Product Design (0 to 1)</option>
+              <option value="design-system">Design System & UI Library</option>
+              <option value="advisory">Startup Advisory & UX Audit</option>
+              <option value="branding">Brand Identity & Digital Presence</option>
+            </select>
+          </div>
+          <button type="submit" class="submit-booking-btn" id="submitBooking">Confirm Call Request ↗</button>
+        </form>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

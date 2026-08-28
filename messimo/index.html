@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Messimo - Work Onboarding</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="page-wrapper">
+        <!-- Tablet / App Frame -->
+        <div class="device-frame" id="deviceFrame">
+            <div class="app-container">
+                
+                <!-- Left Content Column -->
+                <section class="content-column">
+                    <!-- Brand Header -->
+                    <header class="brand-header">
+                        <div class="logo">
+                            <span class="logo-icon">
+                                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M4 4H18C19.1046 4 20 4.89543 20 6V15C20 16.1046 19.1046 17 18 17H8L4 20.5V4Z" fill="#78be39"/>
+                                    <path d="M10 8.5H14M12 6.5V10.5" stroke="white" stroke-width="1.8" stroke-linecap="round"/>
+                                </svg>
+                            </span>
+                            <span class="logo-text">messimo</span>
+                        </div>
+                    </header>
+
+                    <!-- Progress Stepper -->
+                    <div class="stepper-section">
+                        <div class="progress-bars" aria-label="Step 2 of 6">
+                            <div class="bar completed"></div>
+                            <div class="bar current"></div>
+                            <div class="bar"></div>
+                            <div class="bar"></div>
+                            <div class="bar"></div>
+                            <div class="bar"></div>
+                        </div>
+                        <span class="step-label">2 of 6</span>
+                    </div>
+
+                    <!-- Main Question -->
+                    <h1 class="main-heading">
+                        What a kind of work<br>do you do?
+                    </h1>
+
+                    <!-- Work Selection Carousel / Container -->
+                    <div class="options-wrapper">
+                        <div class="options-track" id="optionsTrack">
+                            
+                            <!-- Card 1: Business management -->
+                            <div class="work-card" data-id="business" tabindex="0" role="button" aria-pressed="false">
+                                <div class="card-icon">
+                                    <svg width="34" height="34" viewBox="0 0 24 24" fill="currentColor">
+                                        <!-- Collar and Tie Icon -->
+                                        <path d="M7 3L10 6L9 9L12 10L15 9L14 6L17 3H14L12 5L10 3H7Z" />
+                                        <path d="M10.5 10.5L9 21L12 23L15 21L13.5 10.5L12 11.5L10.5 10.5Z" />
+                                        <circle cx="12" cy="7" r="1.5" fill="#ffffff" opacity="0.3"/>
+                                    </svg>
+                                </div>
+                                <h3 class="card-title">Business<br>management</h3>
+                                <div class="check-badge">
+                                    <svg width="12" height="12" viewBox="0 0 16 16" fill="none">
+                                        <path d="M3.5 8.5L6.5 11.5L12.5 4.5" stroke="#1d231e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </div>
+                            </div>
+
+                            <!-- Card 2: Design (Selected by default) -->
+                            <div class="work-card selected" data-id="design" tabindex="0" role="button" aria-pressed="true">
+                                <div class="card-icon">
+                                    <svg width="34" height="34" viewBox="0 0 24 24" fill="currentColor">
+                                        <!-- Crossed ruler and drafting pen / compass -->
+                                        <path d="M3.7 6.3L6.3 3.7C6.7 3.3 7.3 3.3 7.7 3.7L10.3 6.3L8.7 7.9L9.7 8.9L11.3 7.3L12.7 8.7L11.1 10.3L12.1 11.3L13.7 9.7L16.3 12.3C16.7 12.7 16.7 13.3 16.3 13.7L13.7 16.3C13.3 16.7 12.7 16.7 12.3 16.3L3.7 7.7C3.3 7.3 3.3 6.7 3.7 6.3Z" opacity="0.95" />
+                                        <path d="M14.5 4.5L19.5 9.5L18 11L13 6L14.5 4.5Z" />
+                                        <path d="M17.5 12L12 17.5L8.5 21L11.5 17.5L17 12H17.5Z" />
+                                        <circle cx="19" cy="5" r="1.5" />
+                                    </svg>
+                                </div>
+                                <h3 class="card-title">Design</h3>
+                                <div class="check-badge">
+                                    <svg width="12" height="12" viewBox="0 0 16 16" fill="none">
+                                        <path d="M3.5 8.5L6.5 11.5L12.5 4.5" stroke="#1d231e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </div>
+                            </div>
+
+                            <!-- Card 3: Development -->
+                            <div class="work-card" data-id="development" tabindex="0" role="button" aria-pressed="false">
+                                <div class="card-icon">
+                                    <svg width="34" height="34" viewBox="0 0 24 24" fill="currentColor">
+                                        <!-- Window / Code Terminal Icon -->
+                                        <path fill-rule="evenodd" clip-rule="evenodd" d="M3 5C3 3.89543 3.89543 3 5 3H19C20.1046 3 21 3.89543 21 5V19C21 20.1046 20.1046 21 19 21H5C3.89543 21 3 20.1046 3 19V5ZM5 5V7H19V5H5ZM5 9V19H19V9H5Z" />
+                                        <path d="M7.5 12.5L9.5 14L7.5 15.5" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path d="M11 15.5H14" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+                                    </svg>
+                                </div>
+                                <h3 class="card-title">Development</h3>
+                                <div class="check-badge">
+                                    <svg width="12" height="12" viewBox="0 0 16 16" fill="none">
+                                        <path d="M3.5 8.5L6.5 11.5L12.5 4.5" stroke="#1d231e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </div>
+                            </div>
+
+                            <!-- Card 4: Marketing -->
+                            <div class="work-card" data-id="marketing" tabindex="0" role="button" aria-pressed="false">
+                                <div class="card-icon">
+                                    <svg width="34" height="34" viewBox="0 0 24 24" fill="currentColor">
+                                        <!-- Shopping cart / Bullhorn / Growth chart icon -->
+                                        <path d="M4 4H6L7.6 12.5C7.75 13.3 8.45 13.9 9.25 13.9H17.5C18.25 13.9 18.9 13.35 19.1 12.6L20.5 7.5H6.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <circle cx="9.5" cy="18.5" r="1.8" />
+                                        <circle cx="17.5" cy="18.5" r="1.8" />
+                                        <path d="M10 9L13 6L16 9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </div>
+                                <h3 class="card-title">Marketing</h3>
+                                <div class="check-badge">
+                                    <svg width="12" height="12" viewBox="0 0 16 16" fill="none">
+                                        <path d="M3.5 8.5L6.5 11.5L12.5 4.5" stroke="#1d231e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <!-- Right Scroll / Next Arrow Action -->
+                        <button class="carousel-arrow" id="nextSlideBtn" aria-label="Next options">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                                <path d="M9 5L16 12L9 19" stroke="white" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </button>
+                    </div>
+
+                    <!-- Carousel Pagination Dots -->
+                    <div class="carousel-dots" aria-hidden="true">
+                        <span class="dot active"></span>
+                        <span class="dot mid"></span>
+                        <span class="dot"></span>
+                    </div>
+
+                    <!-- Bottom Action Buttons -->
+                    <footer class="actions-footer">
+                        <button class="btn btn-back" id="backBtn" type="button">Back</button>
+                        <button class="btn btn-continue" id="continueBtn" type="button">Continue</button>
+                    </footer>
+                </section>
+
+                <!-- Right Visual Column (3D Character) -->
+                <aside class="visual-column">
+                    <div class="character-card">
+                        <img src="character.jpg" alt="3D character of a cheerful professional working on a laptop" class="character-image" id="characterImg">
+                    </div>
+                </aside>
+
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

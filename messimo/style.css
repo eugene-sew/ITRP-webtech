@@ -1,0 +1,493 @@
+/* ==========================================================================
+   Messimo Web UI Design System
+   ========================================================================== */
+
+:root {
+    /* Color Palette */
+    --bg-canvas: #cae89b;
+    --bezel-dark: #192019;
+    --app-white: #ffffff;
+    --card-track-bg: #f5f7f5;
+    
+    /* Greens */
+    --primary-green: #7bbd38;
+    --bright-lime: #93e839;
+    --lime-hover: #9ef33f;
+    --dark-green-step: #173d1f;
+    --step-inactive: #e6eae4;
+    --badge-green: #8fe53b;
+
+    /* Neutrals & Dark Tones */
+    --text-primary: #1d221e;
+    --text-muted: #808c81;
+    --card-dark: #222823;
+    --card-dark-hover: #2a312b;
+    --border-light: #e1e7e0;
+    --shadow-soft: 0 4px 14px rgba(0, 0, 0, 0.03);
+    --shadow-bezel: 0 30px 70px -15px rgba(25, 45, 20, 0.35), 0 0 0 1px rgba(0, 0, 0, 0.08);
+
+    /* Typography */
+    --font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-family);
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* ==========================================================================
+   Device / Tablet Frame
+   ========================================================================== */
+
+.page-wrapper {
+    width: 100%;
+    max-width: 1060px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.device-frame {
+    background-color: var(--bezel-dark);
+    padding: 16px;
+    border-radius: 42px;
+    box-shadow: var(--shadow-bezel);
+    width: 100%;
+    position: relative;
+}
+
+.app-container {
+    background-color: var(--app-white);
+    border-radius: 30px;
+    padding: 36px 36px 36px 42px;
+    display: grid;
+    grid-template-columns: 1.38fr 0.92fr;
+    gap: 36px;
+    min-height: 560px;
+    align-items: stretch;
+    position: relative;
+}
+
+/* ==========================================================================
+   Left Column: Content & Form
+   ========================================================================== */
+
+.content-column {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-width: 0;
+}
+
+/* Brand Header */
+.brand-header {
+    margin-bottom: 20px;
+}
+
+.logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    user-select: none;
+}
+
+.logo-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo-text {
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: -0.4px;
+    color: var(--text-primary);
+}
+
+/* Stepper Section */
+.stepper-section {
+    margin-bottom: 20px;
+}
+
+.progress-bars {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 7px;
+    max-width: 230px;
+}
+
+.bar {
+    height: 4.5px;
+    flex: 1;
+    border-radius: 99px;
+    background-color: var(--step-inactive);
+    transition: all 0.3s ease;
+}
+
+.bar.completed {
+    background-color: var(--dark-green-step);
+}
+
+.bar.current {
+    background-color: var(--primary-green);
+}
+
+.step-label {
+    font-size: 11.5px;
+    font-weight: 600;
+    color: var(--text-muted);
+}
+
+/* Main Heading */
+.main-heading {
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 1.16;
+    letter-spacing: -0.7px;
+    color: var(--text-primary);
+    margin-bottom: 24px;
+}
+
+/* Options Container / Cards Box */
+.options-wrapper {
+    position: relative;
+    background-color: var(--card-track-bg);
+    border-radius: 24px;
+    padding: 14px;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+}
+
+.options-track {
+    display: flex;
+    gap: 12px;
+    width: 100%;
+    overflow-x: auto;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    scroll-behavior: smooth;
+    padding: 2px 2px;
+}
+
+.options-track::-webkit-scrollbar {
+    display: none;
+}
+
+/* Work Card Component */
+.work-card {
+    flex: 1;
+    min-width: 104px;
+    max-width: 120px;
+    height: 156px;
+    background-color: var(--app-white);
+    border-radius: 20px;
+    padding: 20px 8px 16px 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    cursor: pointer;
+    border: 2px solid transparent;
+    box-shadow: var(--shadow-soft);
+    transition: all 0.22s cubic-bezier(0.2, 0.8, 0.2, 1);
+    user-select: none;
+    outline: none;
+}
+
+.work-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+}
+
+.work-card:focus-visible {
+    border-color: var(--primary-green);
+}
+
+.work-card .card-icon {
+    color: var(--primary-green);
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.22s ease, color 0.22s ease;
+}
+
+.work-card:hover .card-icon {
+    transform: scale(1.06);
+}
+
+.work-card .card-title {
+    font-size: 12.5px;
+    font-weight: 600;
+    line-height: 1.25;
+    text-align: center;
+    color: var(--text-primary);
+    transition: color 0.22s ease;
+}
+
+/* Check Badge */
+.work-card .check-badge {
+    position: absolute;
+    top: 9px;
+    right: 9px;
+    width: 18px;
+    height: 18px;
+    background-color: var(--badge-green);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transform: scale(0.5);
+    transition: all 0.22s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+/* Selected Work Card State */
+.work-card.selected {
+    background-color: var(--card-dark);
+    box-shadow: 0 10px 24px rgba(25, 35, 25, 0.2);
+    transform: translateY(-1px);
+}
+
+.work-card.selected:hover {
+    background-color: var(--card-dark-hover);
+    transform: translateY(-3px);
+}
+
+.work-card.selected .card-icon {
+    color: var(--app-white);
+}
+
+.work-card.selected .card-title {
+    color: var(--app-white);
+    font-weight: 600;
+}
+
+.work-card.selected .check-badge {
+    opacity: 1;
+    transform: scale(1);
+}
+
+/* Carousel Arrow Button */
+.carousel-arrow {
+    position: absolute;
+    right: -12px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 28px;
+    height: 28px;
+    background-color: var(--card-dark);
+    border: none;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    transition: all 0.2s ease;
+    z-index: 5;
+    outline: none;
+}
+
+.carousel-arrow:hover {
+    background-color: #000000;
+    transform: translateY(-50%) scale(1.1);
+}
+
+.carousel-arrow:active {
+    transform: translateY(-50%) scale(0.95);
+}
+
+/* Carousel Pagination Dots */
+.carousel-dots {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 20px;
+}
+
+.dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background-color: var(--step-inactive);
+    transition: all 0.25s ease;
+}
+
+.dot.active {
+    background-color: var(--dark-green-step);
+    width: 6.5px;
+    height: 6.5px;
+}
+
+.dot.mid {
+    background-color: var(--primary-green);
+}
+
+/* Actions Footer */
+.actions-footer {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: auto;
+}
+
+.btn {
+    font-family: var(--font-family);
+    font-size: 13.5px;
+    font-weight: 700;
+    padding: 12px 28px;
+    border-radius: 99px;
+    cursor: pointer;
+    border: none;
+    outline: none;
+    transition: all 0.2s cubic-bezier(0.2, 0.8, 0.2, 1);
+    user-select: none;
+}
+
+.btn-back {
+    background-color: var(--app-white);
+    color: var(--text-primary);
+    border: 1.5px solid var(--border-light);
+}
+
+.btn-back:hover {
+    background-color: #f7f9f7;
+    border-color: #d1d9d0;
+    transform: translateY(-1px);
+}
+
+.btn-back:active {
+    transform: translateY(1px);
+}
+
+.btn-continue {
+    background-color: var(--bright-lime);
+    color: #172413;
+    padding: 12px 34px;
+}
+
+.btn-continue:hover {
+    background-color: var(--lime-hover);
+    box-shadow: 0 6px 18px rgba(147, 230, 57, 0.35);
+    transform: translateY(-1px);
+}
+
+.btn-continue:active {
+    transform: translateY(1px);
+    box-shadow: none;
+}
+
+/* ==========================================================================
+   Right Column: 3D Visual Character
+   ========================================================================== */
+
+.visual-column {
+    display: flex;
+    align-items: stretch;
+    height: 100%;
+}
+
+.character-card {
+    background-color: #cee8a1;
+    border-radius: 26px;
+    overflow: hidden;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.character-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 25%;
+    display: block;
+    border-radius: 26px;
+    transition: transform 0.4s ease;
+}
+
+.character-card:hover .character-image {
+    transform: scale(1.02);
+}
+
+/* ==========================================================================
+   Responsive Adaptations
+   ========================================================================== */
+
+@media (max-width: 920px) {
+    .app-container {
+        grid-template-columns: 1fr;
+        padding: 32px 24px;
+        gap: 24px;
+    }
+
+    .visual-column {
+        order: -1;
+        max-height: 260px;
+    }
+
+    .character-image {
+        height: 260px;
+        object-position: center 20%;
+    }
+
+    .main-heading {
+        font-size: 28px;
+    }
+
+    .options-track {
+        justify-content: flex-start;
+    }
+}
+
+@media (max-width: 580px) {
+    body {
+        padding: 10px;
+    }
+
+    .device-frame {
+        padding: 8px;
+        border-radius: 28px;
+    }
+
+    .app-container {
+        padding: 20px 16px;
+        border-radius: 22px;
+    }
+
+    .main-heading {
+        font-size: 24px;
+    }
+
+    .work-card {
+        min-width: 92px;
+        max-width: 100px;
+        height: 140px;
+        padding: 16px 6px 12px 6px;
+    }
+
+    .work-card .card-title {
+        font-size: 11px;
+    }
+}
